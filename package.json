@@ -1,0 +1,27 @@
+{
+  "name": "yetkili-denetim-bot",
+  "version": "1.0.0",
+  "description": "Discord sunucularında yetkililerin performansını denetleyen, puanlayan ve raporlayan bot",
+  "main": "bot.js",
+  "private": true,
+  "scripts": {
+    "start": "node bot.js",
+    "deploy": "node deploy-commands.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo \"Build completed successfully\""
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "yetkili",
+    "denetim",
+    "moderation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "node-cron": "^4.2.1"
+  }
+}

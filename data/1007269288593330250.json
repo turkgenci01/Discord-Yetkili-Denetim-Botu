@@ -1,0 +1,183 @@
+{
+  "guildId": "1007269288593330250",
+  "setup": true,
+  "config": {
+    "moderatorRoleId": "1435880397580926988",
+    "votingChannelId": "1463526976995459112",
+    "statusChannelId": "1457361765082861801",
+    "dailyPointsChannelId": "1463526267943915564",
+    "voiceActivityChannelId": "1463536248315707524"
+  },
+  "moderators": {
+    "1041307919347613746": {
+      "userId": "1041307919347613746",
+      "username": "i_zekro_g",
+      "totalPoints": 0,
+      "dailyPoints": 0,
+      "monthlyPoints": 0,
+      "votes": [],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646128
+    },
+    "1123669589801324665": {
+      "userId": "1123669589801324665",
+      "username": "zylowx",
+      "totalPoints": 100,
+      "dailyPoints": 100,
+      "monthlyPoints": 100,
+      "votes": [
+        {
+          "voterId": "1123669589801324665",
+          "voterName": "zylowx",
+          "moderatorId": "1123669589801324665",
+          "points": 100,
+          "reason": "aaaaewqerr23r23r23",
+          "timestamp": 1769005947654
+        }
+      ],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646132
+    },
+    "1000425128817086534": {
+      "userId": "1000425128817086534",
+      "username": "turk_genci",
+      "totalPoints": 200,
+      "dailyPoints": 200,
+      "monthlyPoints": 200,
+      "votes": [
+        {
+          "voterId": "1000425128817086534",
+          "voterName": "turk_genci",
+          "moderatorId": "1000425128817086534",
+          "points": 100,
+          "reason": "Taşşakalrına beton yetmez",
+          "timestamp": 1769004775447
+        },
+        {
+          "voterId": "973986471390355507",
+          "voterName": "ashuraihen",
+          "moderatorId": "1000425128817086534",
+          "points": 100,
+          "reason": "bu adam kaliteli içerikler yapıyor dostum 1000 puan olsaydı 1000 puan verirdim.",
+          "timestamp": 1769005578956
+        }
+      ],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646154
+    },
+    "1136228955989479486": {
+      "userId": "1136228955989479486",
+      "username": "nuroyzb",
+      "totalPoints": 0,
+      "dailyPoints": 0,
+      "monthlyPoints": 0,
+      "votes": [],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646172
+    },
+    "1180774266531237919": {
+      "userId": "1180774266531237919",
+      "username": "se_f5a",
+      "totalPoints": 0,
+      "dailyPoints": 0,
+      "monthlyPoints": 0,
+      "votes": [],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646184
+    },
+    "1254037356856606761": {
+      "userId": "1254037356856606761",
+      "username": "112adma",
+      "totalPoints": 0,
+      "dailyPoints": 0,
+      "monthlyPoints": 0,
+      "votes": [],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646197
+    },
+    "833991181482065970": {
+      "userId": "833991181482065970",
+      "username": "bugrayzb",
+      "totalPoints": 0,
+      "dailyPoints": 0,
+      "monthlyPoints": 0,
+      "votes": [],
+      "voiceTime": {
+        "daily": 0,
+        "monthly": 0,
+        "lastActive": null
+      },
+      "promotions": [],
+      "createdAt": 1769004646199
+    }
+  },
+  "votes": [
+    {
+      "voterId": "1000425128817086534",
+      "voterName": "turk_genci",
+      "moderatorId": "1000425128817086534",
+      "points": 100,
+      "reason": "Taşşakalrına beton yetmez",
+      "timestamp": 1769004775447
+    },
+    {
+      "voterId": "973986471390355507",
+      "voterName": "ashuraihen",
+      "moderatorId": "1000425128817086534",
+      "points": 100,
+      "reason": "bu adam kaliteli içerikler yapıyor dostum 1000 puan olsaydı 1000 puan verirdim.",
+      "timestamp": 1769005578956
+    },
+    {
+      "voterId": "1123669589801324665",
+      "voterName": "zylowx",
+      "moderatorId": "1123669589801324665",
+      "points": 100,
+      "reason": "aaaaewqerr23r23r23",
+      "timestamp": 1769005947654
+    }
+  ],
+  "voiceActivity": {},
+  "dailyVotes": {
+    "1000425128817086534": {
+      "1000425128817086534": "Wed Jan 21 2026"
+    },
+    "973986471390355507": {
+      "1000425128817086534": "Wed Jan 21 2026"
+    },
+    "1123669589801324665": {
+      "1123669589801324665": "Wed Jan 21 2026"
+    }
+  },
+  "createdAt": 1769004645333
+}
